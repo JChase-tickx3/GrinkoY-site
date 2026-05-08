@@ -1,15 +1,15 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-    // Ищем элементы по КЛАССАМ (с точкой), а не по ID
+    
     const burger = document.querySelector('.burger');
     const nav = document.querySelector('.nav'); 
     const navLinks = document.querySelectorAll('.nav__link');
 
-    // Делаем проверку, чтобы избежать ошибок, если элементов нет на странице
+   
     if (burger && nav) {
         burger.addEventListener('click', () => {
             nav.classList.toggle('active');
-            burger.classList.toggle('active'); // Переключаем класс и на самом бургере для анимации
+            burger.classList.toggle('active'); 
         });
     }
 
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- Твой код формы ниже оставляем без изменений ---
+   
     const form = document.getElementById('leadForm');
     const nameInput = document.getElementById('name');
     const phoneInput = document.getElementById('phone');
